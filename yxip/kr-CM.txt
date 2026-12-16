@@ -1,0 +1,2 @@
+kr.cm.hosts.dpdns.org#KR-CM-域名
+15.165.63.2:443#KR-CM-15.165.63.2-443-5.33MB/s-65ms
