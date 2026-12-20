@@ -1,2 +1,3 @@
 tw.ct.hosts.dpdns.org#TW-CT-域名
+tw.yxip.hosts.dpdns.org#TW-CT-yxip域名
 43.213.47.40:443#TW-CT-43.213.47.40-443-20.07MB/s-106ms
