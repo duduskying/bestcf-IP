@@ -1,2 +1,3 @@
 kr.cm.hosts.dpdns.org#KR-CM-域名
-15.165.63.2:443#KR-CM-15.165.63.2-443-5.33MB/s-65ms
+kr.yxip.hosts.dpdns.org#KR-CM-yxip域名
+54.180.151.15:443#KR-CM-54.180.151.15-443-35.98MB/s-60ms
