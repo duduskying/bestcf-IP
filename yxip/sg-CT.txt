@@ -1,5 +1,5 @@
 sg.ct.hosts.dpdns.org#SG-CT-域名
-sg.yxip.hosts.dpdns.org#SG-CT-yxip域名
+sg.ct.yxip.hosts.dpdns.org#SG-CT-yxip域名
 18.141.208.166:443#SG-CT-18.141.208.166-443-28.32MB/s-80ms
 13.212.207.124:443#SG-CT-13.212.207.124-443-27.83MB/s-78ms
 3.1.187.169:443#SG-CT-3.1.187.169-443-26.68MB/s-82ms

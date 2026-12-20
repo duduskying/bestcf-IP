@@ -1,5 +1,5 @@
 sg.cm.hosts.dpdns.org#SG-CM-域名
-sg.yxip.hosts.dpdns.org#SG-CM-yxip域名
+sg.cm.yxip.hosts.dpdns.org#SG-CM-yxip域名
 172.236.142.250:443#SG-CM-172.236.142.250-443-23.98MB/s-94ms
 89.34.227.105:2053#SG-CM-89.34.227.105-2053-21.21MB/s-94ms
 216.195.195.205:443#SG-CM-216.195.195.205-443-20.76MB/s-87ms

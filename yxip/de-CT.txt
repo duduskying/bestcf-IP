@@ -1,4 +1,4 @@
 de.ct.hosts.dpdns.org#DE-CT-域名
-de.yxip.hosts.dpdns.org#DE-CT-yxip域名
+de.ct.yxip.hosts.dpdns.org#DE-CT-yxip域名
 104.24.28.41:443#DE-CT-104.24.28.41-443-10.05MB/s-153ms
 104.25.244.29:443#DE-CT-104.25.244.29-443-9.44MB/s-157ms

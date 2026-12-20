@@ -1,5 +1,5 @@
 us.cm.hosts.dpdns.org#US-CM-域名
-us.yxip.hosts.dpdns.org#US-CM-yxip域名
+us.cm.yxip.hosts.dpdns.org#US-CM-yxip域名
 216.195.213.238:1891#US-CM-216.195.213.238-1891-19.58MB/s-210ms
 38.189.55.119:8443#US-CM-38.189.55.119-8443-13.27MB/s-168ms
 216.195.213.236:1891#US-CM-216.195.213.236-1891-9.55MB/s-250ms

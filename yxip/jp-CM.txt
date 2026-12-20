@@ -1,5 +1,5 @@
 jp.cm.hosts.dpdns.org#JP-CM-域名
-jp.yxip.hosts.dpdns.org#JP-CM-yxip域名
+jp.cm.yxip.hosts.dpdns.org#JP-CM-yxip域名
 139.162.70.21:443#JP-CM-139.162.70.21-443-32.67MB/s-82ms
 54.168.245.61:443#JP-CM-54.168.245.61-443-28.33MB/s-82ms
 104.105.140.77:443#JP-CM-104.105.140.77-443-28.31MB/s-83ms
