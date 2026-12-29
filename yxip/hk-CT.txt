@@ -1,5 +1,4 @@
 hk.ct.hosts.dpdns.org#HK-CT-域名
-hk.ct.yxip.hosts.dpdns.org#HK-CT-yxip域名
 8.218.102.168:443#HK-CT-8.218.102.168-443-31.16MB/s-55ms
 125.31.3.135:443#HK-CT-125.31.3.135-443-28.32MB/s-57ms
 45.135.119.123:443#HK-CT-45.135.119.123-443-9.87MB/s-181ms

@@ -1,5 +1,4 @@
 kr.ct.hosts.dpdns.org#KR-CT-域名
-kr.ct.yxip.hosts.dpdns.org#KR-CT-yxip域名
 152.69.227.76:8443#KR-CT-152.69.227.76-8443-26.50MB/s-68ms
 43.108.80.72:443#KR-CT-43.108.80.72-443-25.68MB/s-68ms
 115.1.222.80:443#KR-CT-115.1.222.80-443-18.88MB/s-64ms

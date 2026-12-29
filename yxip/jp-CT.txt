@@ -1,5 +1,4 @@
 jp.ct.hosts.dpdns.org#JP-CT-域名
-jp.ct.yxip.hosts.dpdns.org#JP-CT-yxip域名
 54.150.192.0:443#JP-CT-54.150.192.0-443-29.52MB/s-71ms
 35.73.153.172:443#JP-CT-35.73.153.172-443-29.50MB/s-71ms
 54.168.245.61:443#JP-CT-54.168.245.61-443-29.06MB/s-71ms
